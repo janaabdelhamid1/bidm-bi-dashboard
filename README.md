@@ -3,7 +3,7 @@
 An interactive Business Intelligence dashboard built with **Python, Streamlit, Plotly, and Pandas** to analyze retail performance across Egyptian branches (2025–2026).
 
 ## 🚀 Live Dashboard
-- **Live URL:** *(هنحط اللينك هنا أول ما يطلع من Streamlit Cloud)*
+- **Live URL:** *(https://bidm-bi-dashboard-ctpesvngboz3yspmpcgmc7.streamlit.app/)
 
 ## 💡 Key Business Insights
 1. **Top Revenue Driver:** **Cairo** leads total revenue scale across all branches, driven heavily by Electronics and Home Appliances.
